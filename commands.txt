@@ -1,0 +1,5 @@
+Run Ansible: ansible-playbook package.yml
+
+Initialize Terraform: ./terraform init
+
+Apply Infrastructure: ./terraform apply -auto-approve

@@ -1,0 +1,10 @@
+---
+- name: Package Frontend Artifact
+  hosts: localhost
+  connection: local
+  tasks:
+    - name: Compress the build directory into a release archive
+      community.general.archive:
+        path: ./artifact-publisher/build
+        dest: ./release.tar.gz
+        format: gz
